@@ -1,0 +1,15 @@
+﻿19/12/2026  ·  Integración 1 para Project Zohar 0.3.1 y 0.3.0
+
+• Identificación independiente de cada distribución mediante las huellas
+  de zmod, zconv y zohar. El paquete de texto es igual en ambas versiones.
+• Se comprueba el mod existente en un entorno aislado, incluyendo lectura
+  de los 592 campos y reversión de los 524 recursos y 216 valores.
+• Se distingue cada retroceso de tiempo según el tipo de entrada anterior
+  y posterior. Se calcula si hay un pulso único o una demora en la cola.
+• Se examinan por separado las pistas de videos sin tabla asociada al
+  repetir el control multimedia. Las cifras se informan sin identificar escenas.
+• Se agregó un modo opcional de reconstrucción desde dos discos preparados
+  o las dos imágenes ya parcheadas. Se extraen localmente los 95 valores
+  de Jin. El kit no necesita guardar sus cadenas ni incluir un ZPK.
+• No cambian las palabras, los tiempos, el orden de las entradas ni el
+  espaciado que ya se había comprobado en la beta 2.

@@ -1,0 +1,73 @@
+﻿XENOSAGA EPISODE II  ·  ADAPTACIÓN PRIVADA DE DOGRATISH
+Project Zohar 0.3.1 y 0.3.0  ·  19 de diciembre de 2026
+
+SI YA GENERASTE LA BETA 2
+
+Usá COMPROBAR.cmd. Vas a probar el ZPK que ya tenés, con las herramientas
+del port que elijas. No necesitás reconvertir los discos ni instalar el mod.
+El control no abre el juego ni el lanzador, no reproduce audio o video y
+no muestra textos del juego.
+
+1. Extraé este kit en una carpeta nueva, corta y con permiso de escritura.
+   Mantené las carpetas de la beta y del perfil donde están.
+2. Extraé la distribución completa de Zohar 0.3.1 para Windows x64 en otra
+   carpeta nueva. Conservá la 0.3.0. No mezcles archivos de las dos.
+3. Ejecutá COMPROBAR.cmd con el mismo Python de la beta, 3.10+ de 64 bits.
+4. Elegí beta2.json en Beta2_…, junto a dogratish-x2-jin-undub.zpk.
+5. Elegí control.json en Prueba_…, junto a data. No hace falta elegir
+   cierre.json. El resultado de ese informe ya está en ESTADO.json.
+6. Elegí la carpeta de Zohar 0.3.1 con zmod.exe, zconv.exe, zohar.exe
+   y x2.project.zpk. Esperá a que se comprueben los cuatro paquetes.
+7. Si aparece el selector opcional, elegí resultado.json junto a Disco_1
+   y Disco_2, de la preparación anterior. Permite estudiar los videos y las
+   cuatro entradas adicionales. Cancelar ese selector conserva la prueba de
+   compatibilidad y el análisis del orden de las marcas. Con Python que pueda
+   leer el índice directamente se usan los videos de la conversión.
+
+RESULTADO
+
+La carpeta Revision_… contiene compatibilidad.json. Se puede compartir ese
+archivo solo. No incluye textos, rutas, imágenes ni nombres de escenas.
+
+• correcto — pasaron los controles indicados en el informe. Si se omitieron
+  los videos, el alcance dice sin_relectura_de_medios.
+• revisar — consultá compatibilidad_mod y orden. El ZPK puede pasar el
+  control y aun así haber una duda de tiempo heredada de la fuente.
+  No se reordena ni se borra ninguna entrada. Para analizar un aviso,
+  conservá tu mod y compartí solamente compatibilidad.json.
+• incompleto — revisá el motivo. Si hay una mezcla de versiones, seleccioná
+  una carpeta limpia de la distribución oficial. Si falta el ZPK, comprobá
+  que elegiste los informes desde las carpetas donde se generaron.
+
+No hace falta iniciar el juego. El TXT opcional PARA_MAS_ADELANTE contiene
+rutas de tu PC y un comando para cuando quieras usar el lanzador. No lo
+compartas. Con el argumento --mod no hace falta importar el mod también.
+Evitá tener otras versiones activadas a la vez. Para volver a la base cerrá
+el lanzador y omití --mod y su ruta, o desactivá el mod si lo importaste.
+Usar el mismo perfil conserva el acceso a sus partidas.
+
+RECONSTRUCCIÓN OPCIONAL
+
+Si ya tenés la beta 2, omití esta sección. RECONSTRUIR.cmd prepara un perfil
+nuevo y otro ZPK privado sin necesitar los kits viejos. Solo admite los dos
+discos USA ya traducidos por Jin v1.0 para la Undub 1.1 de Fei de esta prueba.
+
+• Sí — elegí resultado.json junto a las dos carpetas preparadas.
+• No — elegí ambas ISO parcheadas con Ctrl, o una y después la otra.
+• Elegí la carpeta completa del port. Se escriben los datos en Nueva_…,
+  en la misma unidad que este kit. Reservá espacio para la conversión.
+  Con las ISO también se necesita una copia temporal de un disco por vez.
+  Como orientación, dejá 20 GiB libres. El tamaño final puede variar.
+
+No se sobreescriben discos, perfiles ni mods. Si la operación se interrumpe,
+el perfil nuevo puede quedar incompleto. No borres ningún perfil que ya
+contenga partidas. El ZPK reconstruido usa otra descripción y versión en su
+manifiesto. Sus datos se verifican durante esa misma ejecución. El botón
+COMPROBAR corresponde al ZPK original de la beta 2.
+
+Esta herramienta no reemplaza una partida de prueba. No acredita el idioma
+del audio, la sincronía percibida ni la legibilidad real dentro del juego.
+
+Traducción española de Jin Kisaragi (Jin). Undub 1.1 de Fei.
+Adaptación de Dogratish con asistencia de IA. Trabajo independiente.
+Solo para uso privado. No redistribuir el ZPK ni los datos del juego.

@@ -1,0 +1,74 @@
+{
+  "version": "integracion.1",
+  "fecha": "2026-12-19",
+  "tipo": "Adaptación privada Xenosaga Episode II USA",
+  "traduccion": "Jin Kisaragi v1.0 para Undub",
+  "undub": "Fei 1.1",
+  "adaptacion": "Dogratish",
+  "asistencia_IA": true,
+  "distribucion": "Privada. Sin autorización de publicación confirmada para Episode II.",
+  "beta2_sha256": "12ccb6d61a492b1c02bf43ccdfcd09e4cdeb6871eaeb099d3ef134d92a142659",
+  "cierre_sha256": "392cb9bff22413665b9dbc3a9ee88346de4b69bf41362d1d45fc7337a119602a",
+  "cierre_recibido": {
+    "estado": "revisar",
+    "version": "cierre.1",
+    "juego_iniciado": false,
+    "mod_instalado": false,
+    "contenido_reproducido": false,
+    "paquetes_verificados": 4,
+    "subtitulos": {
+      "tablas": 46,
+      "filas": 1545,
+      "tiempos_descendentes": 5,
+      "tiempos_repetidos": 0,
+      "cabeceras_visibles": 0,
+      "con_ajuste": 1347,
+      "lineas": 1765
+    },
+    "medios": {
+      "inicios_dentro_del_video": 1545,
+      "inicios_fuera_del_video": 0,
+      "pares_con_adx_estereo": 46,
+      "disco_1": 21,
+      "disco_2": 25,
+      "videos_sin_tabla_asociada": 4
+    },
+    "avisos": {},
+    "etapa": 3,
+    "huella_mod_correcta": true,
+    "comprobacion_aislada": true,
+    "valores_programa": 216,
+    "tiempos_y_contenido_intactos": true,
+    "origen_video": "preparacion",
+    "inicios_temporizados": 1545
+  },
+  "compatibilidad": {
+    "0.3.0": "Verificada en aislamiento por el usuario. Revisar cinco retrocesos heredados.",
+    "0.3.1": "Compatible en las pruebas técnicas de Linux. Pendiente la prueba de la copia local en Windows.",
+    "sha256_proyecto_x2": "a9c413a88e8baa85eed5f26dfe80f1d9606d968becee0a42c9e0c65c53d24adf",
+    "archivos_del_episodio_comparados": 687,
+    "sha256_descargas": {
+      "zohar-0.3.0-linux-x86_64.tar.gz": "ea54286c6d5da8abfeadc02325838dde46969a54e48ca813de79a6047c988340",
+      "zohar-0.3.0-windows-x86_64.zip": "8f0da5237783362d18c7ee7dd036179d7aab32d866b7ac91ca10ed2a4ec3d6cc",
+      "zohar-0.3.1-linux-x86_64.tar.gz": "e77bbef713de16f0f549188089254884180e50cd47cf35970b4a7e22a5591de4",
+      "zohar-0.3.1-windows-x86_64.zip": "f4b055cad9fa5cbbbe3069dd87ef197b0ba03f6c9bc018c162127349faf8e440"
+    }
+  },
+  "pruebas": {
+    "unitarias": 27,
+    "casos_del_lector_por_version": 1714,
+    "fragmentos_de_parche_por_version": 777,
+    "eventos_recurso_de_parche": 34,
+    "eventos_simulados_por_version": 6000,
+    "avances_por_version": 18000,
+    "mismo_zpk_de_prueba_en_ambas_versiones": true,
+    "conversion_sintetica_identica": true,
+    "valores_recuperados_en_ambos_discos": 95,
+    "partida_iniciada": false
+  },
+  "pendiente": [
+    "Clasificación de las cinco marcas con los archivos locales",
+    "Prueba visual, contexto, voces, sincronía y cambio de disco en ejecución."
+  ],
+  "episodio_III": "en espera"
+}
