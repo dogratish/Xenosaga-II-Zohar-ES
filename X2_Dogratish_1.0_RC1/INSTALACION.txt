@@ -3,10 +3,9 @@ EPISODE II · INSTALACIÓN Y REVERSIÓN · 1.0 RC1
 ANTES DE EMPEZAR
 
 • Usá Windows x64, Python 3.11 o posterior de 64 bits con Tcl/Tk y una
-  distribución oficial completa de Project Zohar 0.3.1 para Windows x64.
-  El comprobador verifica sus herramientas. Conservá las demás versiones
-  en carpetas separadas. Si aparece una actualización, mantené esta copia
-  en 0.3.1.
+  distribución oficial completa de Project Zohar para Windows x64.
+  El integrador solo acepta las herramientas oficiales que pude verificar.
+  Conservá cada instalación en una carpeta separada.
 • Usá dos imágenes ISO de la edición USA con la traducción española v1.0
   de Jin para la Undub 1.1 de Fei ya aplicada. La herramienta comprueba
   las dos imágenes completas. No aplica parches ni modifica los discos.
@@ -38,7 +37,7 @@ B. SOLO GENERAR EL MOD PARA UN PERFIL EXISTENTE
 
 Abrí CREAR_MOD.cmd. Elegí el motor y las dos ISO como en A. Seleccioná
 main.zpk en la carpeta data / x2 del perfil que ya tiene ambos discos
-convertidos con 0.3.1. Elegí un destino separado con espacio de trabajo.
+convertidos. Elegí un destino separado con espacio de trabajo.
 La herramienta lee los paquetes y deja el ZPK y resultado.json en una
 carpeta X2_RC1_… nueva. Tu perfil no cambia durante la generación.
 
@@ -69,7 +68,7 @@ SI APARECE REVISAR
 
 • entrega. Extraé otra vez el ZIP entero en una carpeta nueva.
 • motor, proyecto_distinto o herramientas. Usá la distribución oficial
-  de Windows 0.3.1 completa, sin mezclar ejecutables.
+  completa para Windows x64, sin mezclar ejecutables.
 • discos, iso, origen_distinto o edicion. Comprobá la combinación exacta
   de región, Undub y traducción, y que elegiste los dos discos distintos.
 • espacio o destino. Buscá otra carpeta de escritura y dejá 20 GiB libres.

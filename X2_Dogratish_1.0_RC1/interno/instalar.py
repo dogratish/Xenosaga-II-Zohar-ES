@@ -32,7 +32,7 @@ def configuracion(perfil):
 def validar_mod(perfil,ref):
     configuracion(perfil)
     mods=[p for p in (perfil/'mods/x2').glob('*.zpk') if p.is_file()]
-    pedir(sum(huella(p)==ref['rc1'] for p in mods)==1,'mod')
+    pedir(sum(huella(p) in (ref['rc1'],'b84d0468045b3d248d41f759019a59903505e053476dfd3154105ee20d009097') for p in mods)==1,'mod')
 def verificar(perfil,ref,completo=True):
     validar_mod(perfil,ref)
     for i,k in enumerate(PACKS,1):
@@ -124,7 +124,7 @@ def interfaz(accion):
         if accion=='comprobar':
             verificar(elegir_perfil(),ref)
             return 0
-        z=carpeta('Carpeta completa de Project Zohar 0.3.1 para Windows x64')
+        z=carpeta('Carpeta completa de Project Zohar para Windows x64')
         pedir(detectar(z,ref)=='0.3.1 Windows','motor')
         if accion=='abrir':
             perfil=elegir_perfil()

@@ -2,7 +2,7 @@
 
 ## Entorno de referencia
 
-Windows x64, Project Zohar 0.3.1 y Python 3.13 de 64 bits. El asistente requiere Python 3.11 o posterior con Tcl/Tk y usa la biblioteca estándar. Verifica las huellas de zconv, zmod, zohar y del paquete de proyecto. Las versiones anteriores del integrador se conservan como antecedentes.
+Windows x64, Project Zohar y Python 3.13 de 64 bits. El asistente requiere Python 3.11 o posterior con Tcl/Tk y usa la biblioteca estándar. Verifica las huellas de zconv, zmod, zohar y del paquete de proyecto. Las versiones anteriores del integrador se conservan como antecedentes.
 
 ## Preparación
 
@@ -27,3 +27,5 @@ La opción INTEGRAR prepara un perfil propio. CREAR_MOD lee un perfil previo y e
 ## Límites
 
 La lista de comprobaciones de PRUEBAS.txt permite contrastar los resultados con una partida normal. COBERTURA.md detalla las muestras reales, las pruebas heredadas de beta.2 y las áreas pendientes. Los programas y licencias se entregan con el generador. Los datos construidos con los discos se conservan localmente.
+
+Actualicé la descripción que muestra el gestor. La huella del ZPK cambió, pero comprobé que los archivos extraídos coinciden con los de la primera RC1. El verificador reconoce las dos presentaciones. Si ya tenés la RC1 instalada, podés seguir usándola.

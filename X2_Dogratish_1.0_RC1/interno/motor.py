@@ -16,7 +16,7 @@ from medios import pedir, Incidencia
 ID='dogratish-x2-jin-undub'
 MOD=ID+'.zpk'
 SUF='.exe' if sys.platform=='win32' else ''
-MANIFIESTO='id = "dogratish-x2-jin-undub"\nname = "Episode II ES | Jin + Undub 1.1 | 1.0 RC1"\nversion = "1.0.0-rc.1"\ngame = "x2"\nauthor = "Dogratish"\ndescription = "Traducción de Jin Kisaragi. Undub 1.1 de Fei. Adaptación de Dogratish con asistencia de IA. Project Zohar 0.3.1."\n'
+MANIFIESTO='id = "dogratish-x2-jin-undub"\nname = "Episode II ES | Jin + Undub 1.1 | 1.0 RC1"\nversion = "1.0.0-rc.1"\ngame = "x2"\nauthor = "Dogratish"\ndescription = "Adapté la traducción de Jin Kisaragi para la Undub 1.1 de Fei a Project Zohar con asistencia de IA."\n'
 
 def detectar(z,ref):
     def leer(k):

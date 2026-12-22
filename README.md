@@ -1,6 +1,6 @@
 # Xenosaga Episode II en español para Project Zohar
 
-**Versión 1.0 RC1** · Windows x64 · Project Zohar 0.3.1
+**Versión 1.0 RC1** · Windows x64 · Project Zohar
 
 [Descargar el mod listo para importar](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/Xenosaga_II_Zohar_ES_v1.0-RC1_Mod.zip) · [Descargar el integrador](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/X2_Dogratish_1.0_RC1.zip) · [Notas de la versión](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/tag/v1.0-rc1)
 
@@ -8,7 +8,7 @@ Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode II en españo
 
 ## ¿Qué archivo descargo?
 
-Necesitás [Project Zohar 0.3.1 para Windows x64](https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1) y los dos discos de la edición estadounidense con la traducción española v1.0 de Jin Kisaragi para la Undub 1.1 de Fei ya aplicada.
+Necesitás [Project Zohar para Windows x64](https://github.com/OpokXeno/project-zohar/releases) y los dos discos de la edición estadounidense con la traducción española v1.0 de Jin Kisaragi para la Undub 1.1 de Fei ya aplicada.
 
 | Si ya tenés… | Descarga |
 |---|---|
@@ -27,7 +27,7 @@ Para desactivar mi adaptación, cerrá el juego y deshabilitala desde **Mods**. 
 
 ## Preparar los discos con el integrador
 
-Para usar el integrador necesitás Python 3.11 o posterior de 64 bits con Tcl/Tk y 20 GiB libres. Probé el asistente con Python 3.13. Extraé `X2_Dogratish_1.0_RC1.zip` en una carpeta nueva y cerrá Zohar.
+Para usar el integrador necesitás Python 3.11 o posterior de 64 bits con Tcl/Tk y 20 GiB libres. El integrador solo acepta las herramientas oficiales de Zohar que pude verificar. Probé el asistente con Python 3.13. Extraé `X2_Dogratish_1.0_RC1.zip` en una carpeta nueva y cerrá Zohar.
 
 Ejecutá `INTEGRAR.cmd`, elegí la carpeta de Zohar, las dos ISO y una carpeta de destino independiente. Cuando aparezca **CORRECTO**, la RC1 ya estará activa en el perfil nuevo. Usá `ABRIR_GESTOR.cmd` y seleccioná `Perfil/data/x2/main.zpk` de ese perfil. Solo necesitás instalar el mod una vez.
 

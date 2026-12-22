@@ -2,15 +2,17 @@ XENOSAGA EPISODE II EN ESPAÑOL
 Adaptación de Dogratish para Project Zohar · 1.0 RC1
 
 Preparé esta adaptación para que puedas usar la traducción española v1.0
-de Jin Kisaragi con la Undub 1.1 de Fei en Project Zohar 0.3.1. Conservé
+de Jin Kisaragi con la Undub 1.1 de Fei en Project Zohar. Conservé
 las palabras y los tiempos de Jin. La adaptación incluye ajustes de interfaz,
 codificación y espaciado de subtítulos.
 
 INICIO RÁPIDO PARA WINDOWS X64
 
 Necesitás los dos discos USA en ISO, ya traducidos con esa combinación,
-Project Zohar 0.3.1 completo para Windows x64 y Python 3.11 o posterior
+Project Zohar completo para Windows x64 y Python 3.11 o posterior
 con Tcl/Tk. Se probó con Python 3.13 de 64 bits.
+
+El integrador solo acepta las herramientas oficiales de Zohar que pude verificar.
 
 1. Extraé el ZIP en una carpeta nueva. Cerrá Zohar.
 2. Abrí INTEGRAR.cmd. Elegí la carpeta de Zohar, las dos ISO con Ctrl

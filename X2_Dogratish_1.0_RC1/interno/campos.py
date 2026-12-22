@@ -16,7 +16,7 @@ def exigir(b,m):
     if not b:
         raise ValueError(m)
 
-# Comportamiento del lector USA de Zohar 0.3.0. La aritmética es de un byte.
+# Comportamiento del lector USA de Zohar. La aritmética es de un byte.
 def conversion(a,b):
     x=(a*2)&255
     if b<159:

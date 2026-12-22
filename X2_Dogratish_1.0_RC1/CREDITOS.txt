@@ -8,8 +8,8 @@ Asistencia técnica y de programación mediante inteligencia artificial.
 Proyecto independiente y no oficial. La autoría de la traducción corresponde
 a Jin. La adaptación cubre la integración técnica con el motor de PC.
 
-Project Zohar 0.3.1
-https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1
+Project Zohar
+https://github.com/OpokXeno/project-zohar/releases
 Se emplean las herramientas de la distribución oficial que aporta cada
 usuario. Se conserva el aviso MIT en interno/Licencia_Zohar.txt.
 

@@ -1,6 +1,6 @@
 # Episode II · Qué se comprobó en 1.0 RC1
 
-La candidata mantiene los cambios de la beta.2 y conserva la traducción de Jin. Se probaron los dos discos USA ya traducidos para la Undub 1.1 con Project Zohar 0.3.1 en Windows x64.
+La candidata mantiene los cambios de la beta.2 y conserva la traducción de Jin. Se probaron los dos discos USA ya traducidos para la Undub 1.1 con Project Zohar en Windows x64.
 
 ## Datos y texto
 

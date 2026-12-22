@@ -1,5 +1,5 @@
 XENOSAGA EPISODE II EN ESPAÑOL PARA PROJECT ZOHAR
-Versión 1.0 RC1 · Windows x64 · Project Zohar 0.3.1
+Versión 1.0 RC1 · Windows x64 · Project Zohar
 
 Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode II en español con la Undub 1.1 de Fei. Integré los textos de interfaz que Project Zohar gestiona por separado y ajusté el espaciado de los subtítulos. Conservé la redacción y los tiempos originales.
 
@@ -8,7 +8,7 @@ X2_Dogratish_1.0_RC1.zpk
 
 REQUISITOS
 
-Necesitás un perfil de Project Zohar 0.3.1 con los dos discos de la edición
+Necesitás un perfil de Project Zohar con los dos discos de la edición
 estadounidense ya convertidos a partir de las ISO con la traducción de
 Jin Kisaragi v1.0 para la Undub 1.1 de Fei.
 Si todavía no preparaste el perfil, leé el apartado siguiente.
@@ -31,6 +31,7 @@ SI TODAVÍA TENÉS LAS ISO SIN CONVERTIR
 
 Usá el integrador que dejé en la misma versión de GitHub.
 https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/tag/v1.0-rc1
+El integrador solo acepta las herramientas oficiales de Zohar que pude verificar.
 Archivo del integrador · X2_Dogratish_1.0_RC1.zip
 
 Extraelo y ejecutá INTEGRAR.cmd. El asistente prepara un perfil nuevo

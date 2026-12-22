@@ -8,12 +8,12 @@ EPISODE II · HISTORIAL
 • Preparé un integrador que crea un perfil separado con el mod habilitado,
   un generador para quien ya convirtió los datos y un comprobador local.
 • Agregué instrucciones de instalación, reversión y pruebas en el juego.
-• La distribución se concentra en Project Zohar 0.3.1 para Windows x64.
+• Preparé la distribución para Project Zohar en Windows x64.
 
 0.3.0-beta.2 · versión anterior
 
 • Integración de la interfaz y adaptación de campos y subtítulos a PC.
-• Verificación posterior con el motor 0.3.1, controles de márgenes y
+• Verificación posterior con el motor, controles de márgenes y
   pruebas de lectura de partidas generadas con y sin el mod.
 
 Las cinco marcas de tiempo descendentes ya existían en los discos.
