@@ -2,33 +2,42 @@
 
 **Versión 1.0 RC1** · Windows x64 · Project Zohar 0.3.1
 
-[Descargar el ZIP para PC](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/X2_Dogratish_1.0_RC1.zip) · [Notas de la versión](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/tag/v1.0-rc1) · [Guía de instalación](X2_Dogratish_1.0_RC1/INSTALACION.txt)
+[Descargar el mod listo para importar](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/Xenosaga_II_Zohar_ES_v1.0-RC1_Mod.zip) · [Descargar el integrador](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/X2_Dogratish_1.0_RC1.zip) · [Notas de la versión](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/tag/v1.0-rc1)
 
-Preparé esta adaptación para poder jugar Xenosaga Episode II en español en PC con las voces en japonés. Partí de la traducción de Jin Kisaragi para la Undub 1.1 de Fei. Mi trabajo consistió en integrar los textos que Project Zohar gestiona por separado y ajustar el espacio entre las letras de los subtítulos sin cambiar lo que escribió Jin.
+Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode II en español con la Undub 1.1 de Fei. Integré los textos de interfaz que Project Zohar gestiona por separado y ajusté el espaciado de los subtítulos. Conservé la redacción y los tiempos originales.
 
-En el ZIP incluí las herramientas para generar el mod en tu equipo a partir de tus propios discos. Las ISO originales quedan intactas.
+## ¿Qué archivo descargo?
 
-## Requisitos
+Necesitás [Project Zohar 0.3.1 para Windows x64](https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1) y los dos discos de la edición estadounidense con la traducción española v1.0 de Jin Kisaragi para la Undub 1.1 de Fei ya aplicada.
 
-- Los dos discos de la edición estadounidense en formato ISO, con la traducción española v1.0 de Jin Kisaragi para la Undub 1.1 de Fei ya aplicada.
-- [Project Zohar 0.3.1 para Windows x64](https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1), con la distribución completa en una carpeta independiente.
-- Python 3.11 o posterior de 64 bits con Tcl/Tk. Hice las pruebas con Python 3.13.
-- 20 GiB libres para la preparación inicial.
+| Si ya tenés… | Descarga |
+|---|---|
+| Ambos discos traducidos y convertidos en un perfil compatible | [Mod listo para importar](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/Xenosaga_II_Zohar_ES_v1.0-RC1_Mod.zip). Incluí el ZPK y un LEEME. |
+| Las dos ISO traducidas, todavía sin convertir | [Integrador](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/X2_Dogratish_1.0_RC1.zip). Prepara el perfil y deja la RC1 activada. |
 
-## Instalación
+## Instalar el mod en un perfil compatible
 
-1. Extraé el [ZIP de la RC1](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/download/v1.0-rc1/X2_Dogratish_1.0_RC1.zip) en una carpeta nueva y cerrá Zohar.
-2. Ejecutá `INTEGRAR.cmd`. Elegí la carpeta de Zohar 0.3.1, las dos ISO y una carpeta de destino vacía fuera del motor y del kit.
-3. Esperá el mensaje **CORRECTO**. En la carpeta nueva `X2_RC1_…` vas a encontrar el perfil con la adaptación habilitada.
-4. Para jugar, abrí `ABRIR_GESTOR.cmd`. Elegí Zohar y el archivo `Perfil/data/x2/main.zpk` de ese perfil. Confirmá que en Mods de Episode II figure una sola versión 1.0 RC1.
+1. Extraé `Xenosaga_II_Zohar_ES_v1.0-RC1_Mod.zip`. Para importar el ZPK no necesitás Python.
+2. Cerrá el juego. Si ya usabas una beta, guardá una copia del perfil y de tus partidas.
+3. Abrí el gestor con el perfil de los discos traducidos. Elegí **Mods → Episode II → Add a mod → Add mod pack (.zpk)**.
+4. Seleccioná `X2_Dogratish_1.0_RC1.zpk` de la carpeta que extrajiste. Si el gestor ofrece actualizar mi beta, reemplazá solo esa adaptación.
+5. Dejá habilitada una sola versión de mi mod, la **1.0 RC1**. Iniciá el juego desde el mismo perfil.
 
-Si ya tenés una conversión compatible y querés generar únicamente el mod, usá `CREAR_MOD.cmd`. En la [guía de instalación](X2_Dogratish_1.0_RC1/INSTALACION.txt) explico cómo importar el archivo y cómo volver a tu perfil anterior.
+Para desactivar mi adaptación, cerrá el juego y deshabilitala desde **Mods**. En el [LEEME del mod](LEEME.txt) explico cómo volver al perfil anterior.
+
+## Preparar los discos con el integrador
+
+Para usar el integrador necesitás Python 3.11 o posterior de 64 bits con Tcl/Tk y 20 GiB libres. Probé el asistente con Python 3.13. Extraé `X2_Dogratish_1.0_RC1.zip` en una carpeta nueva y cerrá Zohar.
+
+Ejecutá `INTEGRAR.cmd`, elegí la carpeta de Zohar, las dos ISO y una carpeta de destino independiente. Cuando aparezca **CORRECTO**, la RC1 ya estará activa en el perfil nuevo. Usá `ABRIR_GESTOR.cmd` y seleccioná `Perfil/data/x2/main.zpk` de ese perfil. Solo necesitás instalar el mod una vez.
+
+Si preferís generar el mod a partir de una conversión compatible, incluí `CREAR_MOD.cmd` en el integrador. En la [guía del integrador](X2_Dogratish_1.0_RC1/INSTALACION.txt) explico los requisitos y cómo resolver los problemas de instalación.
 
 ## Cómo comprobar que funciona
 
-Con el gestor cerrado, ejecutá `COMPROBAR.cmd` y elegí el mismo archivo `main.zpk`. Si aparece **CORRECTO**, el verificador encontró los cuatro paquetes y la RC1 activa. También preparé una [lista de pruebas sin spoilers](X2_Dogratish_1.0_RC1/PRUEBAS.txt) para que puedas comprobarla mientras jugás.
+En el ZIP del integrador incluí `COMPROBAR.cmd`. Con el gestor cerrado, ejecutalo y elegí el archivo `Perfil/data/x2/main.zpk` del perfil preparado. El mensaje **CORRECTO** confirma que el verificador encontró los cuatro paquetes y la RC1 activa.
 
-Podés verificar la descarga con el [SHA-256 del ZIP](SHA256SUMS.txt).
+También preparé una [lista de pruebas sin spoilers](X2_Dogratish_1.0_RC1/PRUEBAS.txt) para cuando juegues. Podés verificar cualquiera de las dos descargas con las [huellas SHA-256](SHA256SUMS.txt).
 
 ## Estado del proyecto
 

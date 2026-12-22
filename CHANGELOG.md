@@ -2,6 +2,7 @@
 
 ## [1.0 RC1](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/tag/v1.0-rc1)
 
+- Agregué el [mod listo para importar](LEEME.txt) como segunda descarga de la RC1. El ZIP contiene el ZPK y un LEEME. Mantuve el integrador para preparar los discos.
 - Mantuve la traducción, los tiempos y el espaciado de la beta.2. Comparé los 976 archivos seleccionados de ambas versiones y coincidieron.
 - Preparé un integrador para crear un perfil nuevo con la RC1 habilitada y una opción para generar solo el mod.
 - Probé el guardado manual desde el menú de Zohar, el autoguardado y ambas cargas. Comparé 29 muestras de subtítulos en 4:3 y 16:9.
