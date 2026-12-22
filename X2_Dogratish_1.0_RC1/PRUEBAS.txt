@@ -1,0 +1,25 @@
+EPISODE II · LISTA DE PRUEBAS DE 1.0 RC1
+
+Marcá los puntos en una copia de este archivo. Usá una partida de prueba,
+una ranura libre y un perfil sin otros mods. Anotá la versión del motor,
+la relación de aspecto y el resultado de cada prueba.
+
+[ ] COMPROBAR devuelve CORRECTO con el gestor cerrado.
+[ ] El gestor muestra una única adaptación 1.0 RC1 activa en Episode II.
+[ ] El juego inicia y responde a los controles.
+[ ] Los menús muestran el español, los acentos y los signos de apertura.
+[ ] Las voces se oyen en japonés. Los subtítulos acompañan las voces.
+    Comprobá varias entradas largas y breves.
+[ ] Las líneas entran completas en la imagen. Revisá también los márgenes
+    de la interfaz de carga y el formato de pantalla que usás.
+[ ] En el primer punto de guardado disponible guardá en una ranura libre.
+    Anotá la hora o el tiempo de juego y esperá a que termine la escritura.
+[ ] Cerrá el juego por completo. Volvé a entrar con el mismo perfil, elegí
+    la ranura de prueba y comprobá que se conserva el progreso.
+[ ] Si usás autoguardado, comprobá que la última partida automática carga.
+[ ] Cuando llegues al cambio de disco, comprobá la continuidad. Guardá
+    en otra ranura de prueba y volvé a cargarla después de cerrar.
+
+Lo que todavía no alcanzaste queda pendiente. Si un punto falla, anotá
+el número de casilla, si el fallo se repite y el tiempo aproximado.
+No hace falta transcribir diálogos ni adjuntar imágenes.

@@ -1,11 +1,14 @@
-# Beta 2 · v1.0-beta.2
+# Historial de cambios
 
-Adaptación para los dos discos USA con traducción de Jin y Undub 1.1 de Fei. Se conservan los textos y los tiempos originales. Se verificaron 524 recursos, 216 valores de programa y 46 tablas de subtítulos en aislamiento con Zohar 0.3.0 y 0.3.1.
+## [1.0 RC1](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/tag/v1.0-rc1)
 
-Pendiente de prueba en partida, incluida la sincronía de cinco subtítulos heredados. Uso privado. Adaptación de Dogratish con asistencia de IA.
+- Mantuve la traducción, los tiempos y el espaciado de la beta.2. Comparé los 976 archivos seleccionados de ambas versiones y coincidieron.
+- Preparé un integrador para crear un perfil nuevo con la RC1 habilitada y una opción para generar solo el mod.
+- Probé el guardado manual desde el menú de Zohar, el autoguardado y ambas cargas. Comparé 29 muestras de subtítulos en 4:3 y 16:9.
+- Incluí una [lista de pruebas](X2_Dogratish_1.0_RC1/PRUEBAS.txt) y una [guía de instalación y reversión](X2_Dogratish_1.0_RC1/INSTALACION.txt).
 
-Descargá **dogratish-x2-jin-undub.zpk** en Assets. SHA-256 esperado
+## [Beta 2](https://github.com/dogratish/Xenosaga-II-Zohar-ES/releases/tag/v1.0-beta.2)
 
-```
-12ccb6d61a492b1c02bf43ccdfcd09e4cdeb6871eaeb099d3ef134d92a142659
-```
+Adapté la traducción de Jin para la Undub 1.1 de Fei. Verifiqué 524 recursos, 216 valores del programa y 46 tablas de subtítulos con Zohar 0.3.0 y 0.3.1.
+
+Conservé el [kit de la beta.2](X2_Dogratish/LEEME.txt) y su [revisión técnica](docs/X2_Dogratish_Revision_0.3.1.md) como referencia histórica. Para la versión actual usá la carpeta [X2_Dogratish_1.0_RC1](X2_Dogratish_1.0_RC1/).

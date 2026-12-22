@@ -1,0 +1,20 @@
+EPISODE II · HISTORIAL
+
+1.0 RC1 · versión interna 1.0.0-rc.1
+
+• Promoví la beta.2 a primera candidata y mantuve el identificador del mod.
+• Verifiqué la equivalencia de 976 archivos de la extracción efectiva,
+  incluidos 452 CSV. Se conservan la redacción, los tiempos y el espaciado.
+• Preparé un integrador que crea un perfil separado con el mod habilitado,
+  un generador para quien ya convirtió los datos y un comprobador local.
+• Agregué instrucciones de instalación, reversión y pruebas en el juego.
+• La distribución se concentra en Project Zohar 0.3.1 para Windows x64.
+
+0.3.0-beta.2 · versión anterior
+
+• Integración de la interfaz y adaptación de campos y subtítulos a PC.
+• Verificación posterior con el motor 0.3.1, controles de márgenes y
+  pruebas de lectura de partidas generadas con y sin el mod.
+
+Las cinco marcas de tiempo descendentes ya existían en los discos.
+Se mantienen tal como están. Ver COBERTURA.md para conocer el alcance.

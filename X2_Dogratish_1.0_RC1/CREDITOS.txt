@@ -1,0 +1,21 @@
+EPISODE II EN ESPAÑOL · 1.0 RC1
+
+Traducción original al español de Jin Kisaragi (Jin), versión 1.0.
+Undub 1.1 de Fei.
+Adaptación a Project Zohar de Dogratish.
+Asistencia técnica y de programación mediante inteligencia artificial.
+
+Proyecto independiente y no oficial. La autoría de la traducción corresponde
+a Jin. La adaptación cubre la integración técnica con el motor de PC.
+
+Project Zohar 0.3.1
+https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1
+Se emplean las herramientas de la distribución oficial que aporta cada
+usuario. Se conserva el aviso MIT en interno/Licencia_Zohar.txt.
+
+Lector de fuentes de Jessi Ray Godsibb
+Se conserva el aviso MIT en interno/Licencia_lector.txt.
+
+El ZIP contiene las herramientas de adaptación y referencias de verificación.
+Cada jugador aporta los dos discos ya traducidos y su copia del motor.
+No redistribuyas los datos convertidos, perfiles ni el ZPK generado.

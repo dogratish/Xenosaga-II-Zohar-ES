@@ -1,0 +1,83 @@
+EPISODE II · INSTALACIÓN Y REVERSIÓN · 1.0 RC1
+
+ANTES DE EMPEZAR
+
+• Usá Windows x64, Python 3.11 o posterior de 64 bits con Tcl/Tk y una
+  distribución oficial completa de Project Zohar 0.3.1 para Windows x64.
+  El comprobador verifica sus herramientas. Conservá las demás versiones
+  en carpetas separadas. Si aparece una actualización, mantené esta copia
+  en 0.3.1.
+• Usá dos imágenes ISO de la edición USA con la traducción española v1.0
+  de Jin para la Undub 1.1 de Fei ya aplicada. La herramienta comprueba
+  las dos imágenes completas. No aplica parches ni modifica los discos.
+• Cerrá el gestor y el juego. No uses una carpeta sincronizada o de solo
+  lectura. Antes de cambiar una instalación que ya usás, guardá una copia
+  de tu perfil entero, incluidas las partidas.
+• Conservá el ZIP original. Extraé todo el contenido junto. Evitá agregar
+  archivos en interno. La primera lectura de cada disco puede tardar.
+
+A. PERFIL INDEPENDIENTE CON EL MOD ACTIVADO
+
+Abrí INTEGRAR.cmd. Elegí la carpeta que contiene zohar.exe, zmod.exe,
+zconv.exe y x2.project.zpk. Seleccioná ambas ISO con Ctrl, o una y luego
+la otra. El orden es indiferente. Elegí una carpeta con 20 GiB disponibles.
+El destino debe estar fuera de las carpetas del kit y del motor.
+
+La herramienta crea una carpeta distinta en cada intento. Solo el resultado
+con CORRECTO y resultado.json está completo. La ruta nueva contiene
+
+• Perfil, con datos convertidos, ajustes y una única RC1 activa.
+• X2_Dogratish_1.0_RC1.zpk, copia local del mod.
+• resultado.json, cifras de integración sin diálogos ni rutas.
+
+No vuelvas a importar el ZPK en ese perfil. El motor se abre únicamente
+cuando usás ABRIR_GESTOR.cmd y confirmás. Ese paso tiene imagen y sonido.
+Seleccioná main.zpk en Perfil / data / x2 cuando te lo pida el asistente.
+
+B. SOLO GENERAR EL MOD PARA UN PERFIL EXISTENTE
+
+Abrí CREAR_MOD.cmd. Elegí el motor y las dos ISO como en A. Seleccioná
+main.zpk en la carpeta data / x2 del perfil que ya tiene ambos discos
+convertidos con 0.3.1. Elegí un destino separado con espacio de trabajo.
+La herramienta lee los paquetes y deja el ZPK y resultado.json en una
+carpeta X2_RC1_… nueva. Tu perfil no cambia durante la generación.
+
+Para probarlo conservando la beta intacta, usá A o trabajá sobre una copia
+independiente de tu perfil. En el gestor de esa copia, desactivá la versión
+anterior, importá el ZPK de RC1 y habilitalo en Mods de Episode II. Las dos
+versiones usan el mismo identificador. Si el gestor ofrece reemplazar la
+anterior, hacelo únicamente en la copia. Cerrá el gestor antes de verificar.
+
+COMPROBACIÓN
+
+COMPROBAR.cmd revisa los cuatro paquetes locales, los ajustes y el mod.
+Elegí el archivo main.zpk del perfil. La configuración compatible tiene los
+datos en el propio perfil y solo una RC1 habilitada. El verificador no lee
+partidas ni inicia el juego. Un resultado CORRECTO confirma la instalación.
+Para la comprobación jugable seguí PRUEBAS.txt.
+
+VOLVER ATRÁS
+
+Cerrá el juego y el gestor. Para volver al perfil anterior, abrí Zohar con
+el acceso que usabas antes. Cada perfil conserva sus ajustes y partidas.
+Para usar los mismos datos sin el mod, deshabilitalo desde Mods. En ese caso
+el verificador de la RC1 avisará que está desactivada. No borres perfiles
+para cambiar de versión. La prueba de carga cruzada solo cubrió partidas
+de laboratorio. Hacé copias antes de trasladar guardados de otra partida.
+
+SI APARECE REVISAR
+
+• entrega. Extraé otra vez el ZIP entero en una carpeta nueva.
+• motor, proyecto_distinto o herramientas. Usá la distribución oficial
+  de Windows 0.3.1 completa, sin mezclar ejecutables.
+• discos, iso, origen_distinto o edicion. Comprobá la combinación exacta
+  de región, Undub y traducción, y que elegiste los dos discos distintos.
+• espacio o destino. Buscá otra carpeta de escritura y dejá 20 GiB libres.
+• perfil, activacion, datos, mod o paquetes. Comprobá el perfil elegido,
+  la ruta de sus datos, que solo esté activa esta versión y que el gestor
+  esté cerrado. Si tenés dudas, repetí A en otra carpeta.
+• Si se interrumpe la conversión, mantené aparte el intento incompleto.
+  Volvé a empezar con espacio suficiente y no reutilices su carpeta.
+• Para comunicar un problema indicá el código, el paso, la versión del
+  motor y si es reproducible. Evitá rutas personales, registros del juego,
+  capturas, partidas y diálogos.
