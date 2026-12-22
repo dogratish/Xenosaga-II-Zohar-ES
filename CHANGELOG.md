@@ -11,4 +11,4 @@
 
 Adapté la traducción de Jin para la Undub 1.1 de Fei. Verifiqué 524 recursos, 216 valores del programa y 46 tablas de subtítulos con Zohar 0.3.0 y 0.3.1.
 
-Conservé el [kit de la beta.2](X2_Dogratish/LEEME.txt) y su [revisión técnica](docs/X2_Dogratish_Revision_0.3.1.md) como referencia histórica. Para la versión actual usá la carpeta [X2_Dogratish_1.0_RC1](X2_Dogratish_1.0_RC1/).
+Conservé el [kit y el informe de la beta.2](historico/README.md) como referencia histórica. Para instalar la adaptación, usá la [guía de la RC1](X2_Dogratish_1.0_RC1/INSTALACION.txt).
