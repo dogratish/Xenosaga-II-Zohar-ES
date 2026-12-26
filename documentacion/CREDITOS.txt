@@ -11,11 +11,7 @@ a Jin. La adaptación cubre la integración técnica con el motor de PC.
 Project Zohar
 https://github.com/OpokXeno/project-zohar/releases
 Se emplean las herramientas de la distribución oficial que aporta cada
-usuario. Se conserva el aviso MIT en interno/Licencia_Zohar.txt.
+usuario. Se conserva el aviso MIT en Licencia_Zohar.txt.
 
 Lector de fuentes de Jessi Ray Godsibb
-Se conserva el aviso MIT en interno/Licencia_lector.txt.
-
-El ZIP contiene las herramientas de adaptación y referencias de verificación.
-Cada jugador aporta los dos discos ya traducidos y su copia del motor.
-No redistribuyas los datos convertidos, perfiles ni el ZPK generado.
+Se conserva el aviso MIT en Licencia_lector.txt.

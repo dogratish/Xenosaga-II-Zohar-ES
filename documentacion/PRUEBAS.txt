@@ -4,7 +4,7 @@ Marcá los puntos en una copia de este archivo. Usá una partida de prueba,
 una ranura libre y un perfil sin otros mods. Anotá la versión del motor,
 la relación de aspecto y el resultado de cada prueba.
 
-[ ] COMPROBAR devuelve CORRECTO con el gestor cerrado.
+[ ] El perfil reconoce los dos discos traducidos.
 [ ] El gestor muestra una única adaptación 1.0 RC1 activa en Episode II.
 [ ] El juego inicia y responde a los controles.
 [ ] Los menús muestran el español, los acentos y los signos de apertura.
