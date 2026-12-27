@@ -2,11 +2,11 @@ EPISODE II EN ESPAÑOL · 1.0 RC1
 
 Traducción original al español de Jin Kisaragi (Jin), versión 1.0.
 Undub 1.1 de Fei.
-Adaptación a Project Zohar de Dogratish.
-Asistencia técnica y de programación mediante inteligencia artificial.
+Soy Dogratish. Adapté la traducción de Jin Kisaragi a Project Zohar y
+la comparto con su autorización. Usé inteligencia artificial como apoyo
+en las tareas técnicas y de programación.
 
-Proyecto independiente y no oficial. La autoría de la traducción corresponde
-a Jin. La adaptación cubre la integración técnica con el motor de PC.
+Hice esta adaptación de forma independiente de Project Zohar.
 
 Project Zohar
 https://github.com/OpokXeno/project-zohar/releases
